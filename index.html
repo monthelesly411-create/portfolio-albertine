@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leslye Kakanou - portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+    *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+    body{font-family:'Poppins',sans-serif;background:#0f0f1a;color:#e0e0e0}
+    nav{position:fixed;top:0;width:100%;background:rgba(15,15,26,0.95);backdrop-filter:blur(10px);padding:20px 0;z-index:100;border-bottom:1px solid #1e1e2e}
+    nav .container{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;padding:0 40px}
+    nav h3{color:#A855F7;font-size:22px}
+    nav a{color:#e0e0e0;text-decoration:none;margin-left:30px;font-weight:500;transition:0.3s}
+    nav a:hover{color:#A855F7}
+    .hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:#0a0a0f;
+  padding:0 20px;
+  position:relative;
+  overflow:hidden;
+}
+.hero::before{
+  content:'';
+  position:absolute;
+  width:600px;
+  height:600px;
+  background:radial-gradient(circle, rgba(37,99,235,0.3) 0%, transparent 70%);
+  top:-200px;
+  right:-200px;
+  border-radius:50%;
+  filter:blur(80px);
+}
+.hero-content{position:relative;z-index:2;max-width:900px}
+.badge{
+  position:absolute;
+  top:-80px;
+  right:0;
+  background:linear-gradient(135deg,#2563EB 0%,#06B6D4 100%);
+  padding:12px 28px;
+  border-radius:50px;
+  font-size:15px;
+  font-weight:600;
+  color:white;
+  box-shadow:0 8px 30px rgba(6,182,212,0.4);
+}
+.portfolio-year{
+  color:#FCD34D;
+  font-size:14px;
+  letter-spacing:3px;
+  font-weight:500;
+  margin-bottom:25px;
+}
+.hero h1{
+  font-size:90px;
+  font-weight:700;
+  line-height:1.1;
+  margin-bottom:20px;
+  color:white;
+}
+.gradient-name{
+  background:linear-gradient(135deg,#2563EB 0%,#06B6D4 100%);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  background-clip:text;
+  font-style:italic;
+}
+.subtitle{
+  font-size:20px;
+  color:#e0e0e0;
+  margin-bottom:8px;
+}
+.school{
+  font-size:18px;
+  color:#FCD34D;
+  margin-bottom:40px;
+}
+.quote{
+  font-size:18px;
+  color:#999;
+  font-style:italic;
+  line-height:1.8;
+  margin-bottom:45px;
+  border-left:3px solid #2563EB;
+  padding-left:25px;
+  display:inline-block;
+  text-align:left;
+}
+.hero-buttons{display:flex;gap:20px;justify-content:center;flex-wrap:wrap}
+.btn-primary{
+  background:linear-gradient(135deg,#2563EB 0%,#06B6D4 100%);
+  color:white;
+  padding:16px 40px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  font-size:17px;
+  transition:0.3s;
+}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(6,182,212,0.4)}
+.btn-outline{
+  border:2px solid #444;
+  color:#ccc;
+  padding:14px 38px;
+  border-radius:12px;
+  text-decoration:none;
+  font-weight:600;
+  font-size:17px;
+  transition:0.3s;
+}
+.btn-outline:hover{border-color:#06B6D4;color:#06B6D4}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,0.3)}
+    section{padding:100px 20px;max-width:1200px;margin:0 auto}
+    h2{font-size:45px;color:#A855F7;margin-bottom:50px;text-align:center}
+    .grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:25px}
+    .card{background:#1a1a2e;padding:30px;border-radius:16px;border-left:4px solid #A855F7;transition:0.3s}
+    .card:hover{transform:translateY(-5px);background:#22223b}
+    .card h3{font-size:20px;margin-bottom:12px;color:white}
+    .card p{color:#aaa;line-height:1.6}
+    .grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px}
+    .attest{background:#1a1a2e;border:2px dashed #A855F7;height:180px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:600;color:#A855F7;font-size:18px}
+    footer{text-align:center;padding:50px 20px;color:#666;border-top:1px solid #1e1e2e;margin-top:50px}
+  #apropos{padding:100px 20px;max-width:1200px;margin:0 auto}
+.apropos-grid{display:grid;grid-template-columns:2fr 1fr;gap:50px;align-items:center}
+.apropos-text h3{font-size:35px;color:#A855F7;margin-bottom:20px}
+.apropos-text p{font-size:18px;line-height:1.8;color:#ccc;margin-bottom:20px}
+.info-box{background:#1a1a2e;padding:25px;border-radius:12px;border-left:4px solid #A855F7}
+.info-box p{margin-bottom:12px}
+.photo-placeholder{width:300px;height:300px;background:#1a1a2e;border:3px dashed #A855F7;border-radius:20px;display:flex;align-items:center;justify-content:center;color:#A855F7;font-weight:600}
+.attest-card{background:#1a1a2e;border-radius:12px;overflow:hidden;border:2px solid #2a2a3e;transition:0.3s}
+.attest-card:hover{transform:translateY(-5px);border-color:#A855F7}
+.attest-card img{width:100%;height:200px;object-fit:cover;background:#0f0f1a}
+.attest-card p{padding:15px;text-align:center;font-weight:600;color:#A855F7}
+
+@media(max-width:768px){.apropos-grid{grid-template-columns:1fr}.photo-placeholder{width:100%}}
+#contact{
+  padding:80px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#1A1A1A 0%,#2D1B69 100%);
+}
+
+.contact-box{
+  max-width:500px;
+  margin:40px auto 0;
+  padding:40px;
+  background:rgba(168,85,247,0.1);
+  border:2px solid #A855F7;
+  border-radius:20px;
+  box-shadow:0 0 40px rgba(168,85,247,0.3);
+}
+
+.contact-box p{
+  font-size:18px;
+  margin:20px 0;
+  color:#E5E5E5;
+}
+  </style>
+</head>
+<body>
+ <!-- NAV -->
+  <nav>
+    <div class="container">
+      <h3>Kakanou Albertine Leslye</h3>
+      <div>
+        <a href="#accueil">Accueil</a>
+        <a href="#projets">Projets</a>
+        <a href="#attestation et badges">Attestation et Badges</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO = ACCUEIL -->
+  <div class="hero" id="accueil">
+  <div class="hero-content">
+    
+    <!-- Badge en haut à droite -->
+    <div class="badge">
+      <span>✦ Génie Informatique</span>
+    </div>
+
+    <!-- Texte au dessus du nom -->
+    <p class="portfolio-year">—— PORTFOLIO 2026</p>
+
+    <!-- Nom en 2 lignes avec dégradé -->
+    <h1>
+      Kakanou<br>
+      <span class="gradient-name">Albertine Leslye</span>
+    </h1>
+
+    <!-- Sous-titres -->
+    <p class="subtitle">Étudiante en Génie Informatique — Niveau 1 DUT</p>
+    <p class="school">Institut Universitaire de Technologie de Douala · Promotion 2026</p>
+
+    <!-- Citation -->
+    <p class="quote">
+      Façonner l’avenir numérique avec passion,<br>
+      précision et créativité — une ligne de code à la fois.
+    </p>
+
+    <!-- Boutons -->
+    <div class="hero-buttons">
+      <a href="#projets" class="btn btn-primary">✦ Voir mes projets</a>
+      <a href="#contact" class="btn btn-outline">Me contacter →</a>
+    </div>
+
+  </div>
+</div>
+<!-- A PROPOS -->
+<section id="apropos">
+  <h2>À Propos de Moi</h2>
+  <div class="apropos-grid" style="grid-template-columns: 1fr">
+    <div class="apropos-text">
+      <h3>Kakanou Albertine Leslye</h3>
+      <p>Étudiante en Génie Informatique niveau 1 DUT à l'Institut Universitaire des Technologies de Douala. Passionnée par le développement web et le cloud computing.</p>
+      
+      <div class="info-box">
+        <p><strong>🎓 Baccalauréat :</strong> Bac C - Lycée Bilingue De New-Bell, Promotion 2025</p>
+        <p><strong>💻 Compétences :</strong> HTML5, CSS3, JavaScript, MySQL</p>
+        <p><strong>🎯 Objectif :</strong> Devenir développeuse full-stack spécialisée en applications web modernes</p>
+      </div>
+    </div>
+  
+
+ <!-- PROJETS -->
+  <section id="projets">
+    <h2>Mes Projets & Rapports</h2>
+    <div class="grid-4">
+      
+      <div class="card">
+        <h3>Rapport de programmation, cloud computing et base de données</h3>
+        <p>Développement d’une application web full-stack. Back-end en Node.js, base de données MySQL, déploiement sur Docker.</p>
+      </div>
+
+      <div class="card">
+        <h3>Cahier des charges - Système de précommande alimentaire en ligne</h3>
+        <p>Analyse des besoins et modélisation UML pour une app de commande. Définition des cas d’usage, diagrammes de classe, et spécifications fonctionnelles du projet.</p>
+      </div>
+
+      <div class="card">
+        <h3>Création du site web de l’IUT</h3>
+        <p>Refonte de l’interface du site institutionnel. Intégration responsive en HTML5, CSS3, JavaScript. Optimisation UX/UI et accessibilité pour mobile.</p>
+      </div>
+
+      <div class="card">
+        <h3>Portfolio personnel responsive</h3>
+        <p>Conception et développement de mon portfolio en 1 page. Design moderne avec dégradé violet, sections dynamiques et hébergement Vercel.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ATTESTATION ET BADGES -->
+  <section id="attestation et badges">
+    <h2>Attestation et Badges</h2>
+    <div class="grid-3">
+  <div class="attest-card">
+  <img src="attestation1.jpg" alt="Attestation 1">
+  <p>Attestation de bureautique</p>
+</div>
+<div class="attest-card">
+  <img src="attestation2.jpg" alt="Attestation 2">
+  <p>Badges d'apprentissage</p>
+</div>
+</div>
+  </section>
+
+ <!-- CONTACT -->
+<section id="contact">
+  <h2>Me Contacter</h2>
+  <div class="contact-box">
+    <p>📧 Email : monthelesly411@gmail.com</p>
+    <p>📱 WhatsApp : +237 693522691</p>
+    <p>📍 Douala, Cameroun</p>
+  </div>
+</section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 - Kakanou Albertine Leslye - Portfolio</p>
+  </footer>   
+</body>
+</html>
